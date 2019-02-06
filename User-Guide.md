@@ -22,13 +22,13 @@ Provides the ability a GCAM landclass into multiple classes based on the fractio
 from extractor import GcamLandclassSplit
 
 # instantiate the class
-c = GcamLandclassSplit(observed_file=<your observed file>,
-                       projected_file=<your GCAM land allocation file>,
+c = GcamLandclassSplit(observed_file='<your observed file>',
+                       projected_file='<your GCAM land allocation file>',
                        target_landclass='RockIceDesert'
                        observed_landclasses=['snow', 'sparse'],
                        metric='basin_id',
                        gcam_year_list=range(2010, 2105, 5)
-                       out_file=<your outfile>)
+                       out_file='<your outfile>')
 
 # to get the output data frame...
 c.df
