@@ -2,7 +2,7 @@
 
 ## Classes
 ### `GcamLandclassSplit`
-The GcamLandclassSplit provides the ability a GCAM landclass into multiple classes based on the fractional amount present in the observed data per subregion.  This method is more desirable than the default "even percentage" split that Demeter conducts.  The output file replaces the GCAM target landclass (e.g. RockIceDesert) with the user-selected classes (e.g. snow and sparse) per subregion.  The new file becomes what is referenced as the projected file in Demeter.
+The `GcamLandclassSplit` class provides the ability a GCAM landclass into multiple classes based on the fractional amount present in the observed data per subregion.  This method is more desirable than the default "even percentage" split that Demeter conducts.  The output file replaces the GCAM target landclass (e.g. RockIceDesert) with the user-selected classes (e.g. snow and sparse) per subregion.  The new file becomes what is referenced as the projected file in Demeter.
 ```
 :param observed_file:           Full path with file name and extension of the observed data file to be used in the
                                     Demeter run.
