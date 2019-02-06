@@ -26,7 +26,7 @@ c = GcamLandclassSplit(observed_file=<your observed file>,
                        target_landclass='RockIceDesert'
                        observed_landclasses=['snow', 'sparse'],
                        metric='basin_id',
-                       out_file=<your outfile>
+                       out_file=<your outfile>)
 
 # run this for a Region/Basin configured file; this will create a new output file
 df = c.process_basin()
