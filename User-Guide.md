@@ -16,7 +16,7 @@ Provides the ability a GCAM landclass into multiple classes based on the fractio
 :return:                        Data frame; optionally, save as file
 ```
 
-### `GcamLandclassSplit` Methods
+### Methods
 `process_basin` - process GCAM land allocation file configured for 32 Regions and 235 Basins.
 `process_aez` - process GCAM land allocation file configured for 32 Regions and 18 AEZs.
 
